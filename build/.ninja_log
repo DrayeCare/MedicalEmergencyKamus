@@ -1,0 +1,9 @@
+# ninja log v7
+114	8229	8187433522460040	CMakeFiles/kamus.dir/libs/imgui/imgui_impl_sdl2.cpp.obj	a90f949168c360dc
+84	9213	8187433522067306	CMakeFiles/kamus.dir/libs/imgui/imgui_tables.cpp.obj	4c47f2e1a76b5fda
+42	9620	8187433521624157	CMakeFiles/kamus.dir/src/main.cpp.obj	8477c5fe0f8e2c67
+69	10188	8187433521909084	CMakeFiles/kamus.dir/libs/imgui/imgui_draw.cpp.obj	1b4642099080acb9
+101	10912	8187433522200566	CMakeFiles/kamus.dir/libs/imgui/imgui_widgets.cpp.obj	1a9dfa3250a95cee
+8311	11583	8187433605914649	CMakeFiles/kamus.dir/libs/imgui/imgui_impl_sdlrenderer2.cpp.obj	edff0d023bd5f54f
+56	12457	8187433521694529	CMakeFiles/kamus.dir/libs/imgui/imgui.cpp.obj	b41de8a8736c4f9b
+12460	13415	8187433645828048	kamus.exe	da8efc995f3bdd0e

@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -e
+cd "$(dirname "$0")"
+
+cache_dir="$(pwd)/build"
+if [ -f build/CMakeCache.txt ] && ! grep -qxF "CMAKE_CACHEFILE_DIR:INTERNAL=$cache_dir" build/CMakeCache.txt; then
+    echo "[run] Cache build dari folder lain terdeteksi, menyiapkan ulang..."
+    rm -rf build
+fi
+
+if [ ! -f build/CMakeCache.txt ]; then
+    echo "[run] Menyiapkan build (pertama kali saja)..."
+    cmake -S . -B build
+fi
+
+echo "[run] Membangun kamus..."
+cmake --build build
+
+echo "[run] Menjalankan kamus..."
+exec ./build/kamus "$@"
